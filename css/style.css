@@ -1,0 +1,119 @@
+/* Configuración de Fondo y Cuerpo */
+body {
+    background: linear-gradient(135deg, #efe7fd, #d1c4e9); /* Degradado lila colorido */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #4a148c; /* Texto morado oscuro */
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Encabezado */
+.main-title {
+    font-size: 3.5rem;
+    margin-bottom: 5px;
+    color: #6a1b9a;
+}
+
+.opciones-label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.link-creadores {
+    color: #1a237e;
+    text-decoration: underline;
+}
+
+/* Contenedor Principal */
+.content-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.user-info {
+    margin: 20px 0;
+    font-size: 1.2rem;
+}
+
+/* Video y Música Centrados */
+.video-container {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.perfil-video {
+    width: 320px;
+    height: 320px;
+    border: 6px solid #9c27b0; /* Borde lila fuerte */
+    border-radius: 20px;
+    background-color: #000;
+}
+
+.music-controls {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.audio-player {
+    width: 320px;
+    /* Tinte para que el reproductor combine con el lila */
+    filter: hue-rotate(250deg) brightness(105%);
+}
+
+/* Iconos de Redes Sociales */
+.social-text-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 30px;
+}
+
+.social-item {
+    width: 150px;
+}
+
+.social-icon {
+    width: 70px;
+    height: 70px;
+    border: 3px solid #6a1b9a;
+    border-radius: 15px;
+    background-color: #fce4ec; /* Fondo rosa pálido para el icono */
+    padding: 8px;
+    margin-bottom: 10px;
+    object-fit: contain;
+}
+
+.social-item p {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #311b92;
+}
+
+/* Navegación Inferior */
+.nav-arrows {
+    display: flex;
+    justify-content: center;
+    gap: 250px;
+    font-size: 3rem;
+    margin-top: 50px;
+}
+
+.arrow {
+    text-decoration: none;
+    color: #4a148c;
+    transition: transform 0.2s;
+}
+
+.arrow:hover {
+    transform: scale(1.2);
+}
+
+.copyright {
+    margin-top: 30px;
+    border-top: 2px solid #7e57c2;
+    padding-top: 15px;
+    font-size: 0.9rem;
+}
